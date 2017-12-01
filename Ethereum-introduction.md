@@ -187,15 +187,15 @@ However, I should note that all technology can only help mankind and the world t
 
 [3] Davis, Joshua (10 October 2011). "The Crypto-Currency: Bitcoin and its mysteriousinventor". The New Yorker. Retrieved 31 October 2014. http://www.newyorker.com/reporting/2011/10/10/111010fa_fact_davis
 <h2>Further reading</h2>
-<ul>
-	<li>[Ethereum website](https://www.ethereum.org/)
-	<li>[Ethereum repository on Github](https://github.com/ethereum)</li>
-	<li>[Ethereum room on Gitter](https://gitter.im/ethereum)</li>
-	<li>[Ethereum research forum](https://ethresear.ch/)
-	<li>[Correct by construction Casper prototype](https://ethresear.ch/t/the-correct-by-construction-casper-paper-prototype-published-at-devcon-tear-it-apart/196)</li>
-	<li>[Casper the Friendly Finality Gadget](https://ethresear.ch/t/latest-casper-basics-tear-it-apart/151/57)</li>
-	<li>[The stateless client concept](https://ethresear.ch/t/the-stateless-client-concept/172)</li>
-	<li>[Ethereum 2 and alternative PoS implementations](https://ethresear.ch/t/ethereum-2-and-alternative-pos-implementations/190/7)</li>
-	<li>[Ethereum wiki](https://en.wikipedia.org/wiki/Ethereum)</li>
-        <li>[Ethereum and the hodlers that love them](https://www.reddit.com/r/ethtrader/comments/6jyn9y/ethereum_the_hodlors_that_love_them/)</li>
+
+* [Ethereum website](https://www.ethereum.org/)
+* [Ethereum repository on Github](https://github.com/ethereum)
+* [Ethereum room on Gitter](https://gitter.im/ethereum)
+* [Ethereum research forum](https://ethresear.ch/)
+* [Correct by construction Casper prototype](https://ethresear.ch/t/the-correct-by-construction-casper-paper-prototype-published-at-devcon-tear-it-apart/196)
+* [Casper the Friendly Finality Gadget](https://ethresear.ch/t/latest-casper-basics-tear-it-apart/151/57)
+* [The stateless client concept](https://ethresear.ch/t/the-stateless-client-concept/172)
+* [Ethereum 2 and alternative PoS implementations](https://ethresear.ch/t/ethereum-2-and-alternative-pos-implementations/190/7)
+* [Ethereum wiki](https://en.wikipedia.org/wiki/Ethereum)
+* [Ethereum and the hodlers that love them](https://www.reddit.com/r/ethtrader/comments/6jyn9y/ethereum_the_hodlors_that_love_them/)
 </ul>
