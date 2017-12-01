@@ -201,5 +201,5 @@ However, I should note that all technology can only help mankind and the world t
 </li>
 	<li>https://en.wikipedia.org/wiki/Ethereum</li>
 </ul>
-https://www.reddit.com/r/ethtrader/comments/6jyn9y/ethereum_the_hodlors_that_love_them/
+[https://www.reddit.com/r/ethtrader/comments/6jyn9y/ethereum_the_hodlors_that_love_them/]
 <!--more-->
