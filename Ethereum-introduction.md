@@ -197,4 +197,5 @@ However, I should note that all technology can only help mankind and the world t
 	<li>[https://ethresear.ch/t/the-stateless-client-concept/172](https://ethresear.ch/t/the-stateless-client-concept/172)</li>
 	<li>[https://ethresear.ch/t/ethereum-2-and-alternative-pos-implementations/190/7](https://ethresear.ch/t/ethereum-2-and-alternative-pos-implementations/190/7)</li>
 	<li>[https://en.wikipedia.org/wiki/Ethereum](https://en.wikipedia.org/wiki/Ethereum)</li>
-* [https://www.reddit.com/r/ethtrader/comments/6jyn9y/ethereum_the_hodlors_that_love_them/](https://www.reddit.com/r/ethtrader/comments/6jyn9y/ethereum_the_hodlors_that_love_them/)
+        <li>[https://www.reddit.com/r/ethtrader/comments/6jyn9y/ethereum_the_hodlors_that_love_them/](https://www.reddit.com/r/ethtrader/comments/6jyn9y/ethereum_the_hodlors_that_love_them/)</li>
+</ul>
