@@ -80,7 +80,7 @@ Examples of<strong> local electricity trading</strong> include: <a href="https:/
 * decentralised financial services like [WeTrust](https://www.wetrust.io);
 * futures-like dapps such as [TimeBank](https://www.stateofthedapps.com/dapps/timebank) and [hodlethereum](https://hodlethereum.com/);
 * sharing car refueling stations with [Share&Charge](https://www.stateofthedapps.com/dapps/share-charge);
-* too many to list and keep up-to-date here, so click <a href="https://dapps.ethercasts.com/" target="_blank" rel="noopener">here</a> instead to go to State of the Dapps for more! Other examples are also mentioned in the Ethereum whitepaper in the <a href="https://github.com/ethereum/wiki/wiki/White-Paper#a-next-generation-smart-contract-and-decentralized-application-platform" target="_blank" rel="noopener">introduction</a> and <a href="https://github.com/ethereum/wiki/wiki/White-Paper#applications" target="_blank" rel="noopener">applications section</a>.
+* too many to list and keep up-to-date here, so click <a href="https://dapps.ethercasts.com/" target="_blank" rel="noopener">here</a> instead to go to State of the Dapps for many more! (There are 854 dapps as of Dec 1 2017.) Other examples are also mentioned in the Ethereum whitepaper in the <a href="https://github.com/ethereum/wiki/wiki/White-Paper#a-next-generation-smart-contract-and-decentralized-application-platform" target="_blank" rel="noopener">introduction</a> and <a href="https://github.com/ethereum/wiki/wiki/White-Paper#applications" target="_blank" rel="noopener">applications section</a>.
 
 Examples that have been conceptualized, but not implemented (at least as far as I am aware of) include:
 <ul>
