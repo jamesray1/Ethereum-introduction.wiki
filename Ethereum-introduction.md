@@ -101,7 +101,7 @@ Running on top of the public Ethereum blockchain (with a token) is better than u
 
 <h2>How do you buy Ether, the currency of Ethereum?</h2>
 
-I suggest that the simplest way is to use [LocalEthereum](https://localethereum.com), where I have found that I can shop around for a better deal than I get with an exchange.
+I suggest that the simplest way is to use [LocalEthereum](https://localethereum.com), where I have found that I can shop around for a better deal than I can find with an exchange, without any trading or withdrawal fees, apart from those associated with different payment methods.
 
 Disclaimer: I have put most of my funds in Ether, the currency of Ethereum. Does that shock you? 😲 Yep, it's risky, but I've done due diligence 🔍 with fundamental analysis, and a little bit of sentiment and technical analysis, and I think that the market cap of Ether will continue to grow 🌱🌳 and increase, albeit with some volatility 📈. I consider it a digital currency that is in a pioneering, rapid growth stage of development (fuelled by a lot of genuine uptake of the currency as well as speculation about its future value, if not its current value), not just an asset. I hope my post will outline why investing in Ether is a good idea (and not just investing a small percentage of your cash, unless you are tied up with a mortgage 🏠 or have other monetary or non-monetary ties or circumstances that limit your investable capital).
 
