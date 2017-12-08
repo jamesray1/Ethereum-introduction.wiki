@@ -198,10 +198,6 @@ I also sent an email to Coinjar to suggest that they develop functionality for p
 I have been able to deposit funds into Coinjar (needing to be less than the transaction limits) but have not been able to get Eth funds as of yet. I have also tried to create an account on BitGo, send coins from Coinjar to BitGo, and use Shapeshift with that account and still with MyEtherWallet, however that didn't work.
 
 I will not discuss trading (which I mean buying with the intention to sell most or all of the purchase at any future time particularly in the short term in order to realize a profit) as I am not very interested in trying to guess the short-term direction of markets (although I admit that trading helps to provide liquidity).
-<h2>Concluding remarks</h2>
-Ether certainly seems like a good investment, and a good alternative to using fiat currencies, as well as an enabler for otherwise uneconomical business, due to lower transaction costs. It's more decentralized nature than central banks has advantages for trade from a local to global scale. With governance applications and systems on top Ethereum, it is even possible to do away with the hindering borders surmounted by nation-states. By doing away with these borders, society can be more open, inclusive and equitable.
-
-However, I should note that all technology can only help mankind and the world to a certain extent. What is more important is for each and every person to become a more peaceful, blissful, God-attuned being. It is often seen in the business world or with many people that God is put aside, ignored, or shunned, or at least to some extent. This is mainly due to ignorance of the profound benefits that come from living a Godly life (or at least making an effort to live such a life). That being said, technological advancement can certainly be beneficial to mankind, but it needs to be coupled with moral and spiritual living, otherwise there will still be suffering. To enter a golden age of both spiritual and material wealth, each person must go within and enter a stillness of body and mind, which is when God starts to manifest, and practice balanced living. Practicing certain techniques such as those given by Self-Realization Fellowship helps each person manifest God within, and from there, express Godliness outwardly at all times.
 
 ## Development
 Want to learn to develop smart contracts with Ethereum, and maybe develop a really useful dapp and become a millionaire?
@@ -219,7 +215,13 @@ If you want to help contribute to core development, there is also:
 * [research](https://github.com/ethereum/research) such as Casper;
 * [EWasM](https://github.com/ewasm);
 * [here](https://gist.github.com/Souptacular/fd197b1fac7c6d2660b0bef27a33ed40#lll-and-evm-stack-resources), [here](https://github.com/ethereum/tests) and [here](https://gitter.im/ethereum/tests) if you're interested in testing; and 
-* [many other repositories](https://github.com/ethereum),
+* [many other repositories](https://github.com/ethereum).
+
+<h2>Concluding remarks</h2>
+
+Ether certainly seems like a good investment, and a good alternative to using fiat currencies, as well as an enabler for otherwise uneconomical business, due to lower transaction costs. It's more decentralized nature than central banks has advantages for trade from a local to global scale. With governance applications and systems on top Ethereum, it is even possible to do away with the hindering borders surmounted by nation-states. By doing away with these borders, society can be more open, inclusive and equitable.
+
+However, all technology can only help mankind and the world to a certain extent. What is more important is for each and every person to become increasingly blissful. Each person must go within and enter a stillness of body and mind, which is when that bliss starts to manifest, and practice balanced living. Practicing certain techniques such as those given by Self-Realization Fellowship, such as daily Kriya yoga meditation, devotion, and moral living, helps each person manifest that bliss within, and from there, express that bliss outwardly at all times.
 
 <h2>Further reading</h2>
 
