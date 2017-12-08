@@ -203,10 +203,26 @@ Ether certainly seems like a good investment, and a good alternative to using fi
 
 However, I should note that all technology can only help mankind and the world to a certain extent. What is more important is for each and every person to become a more peaceful, blissful, God-attuned being. It is often seen in the business world or with many people that God is put aside, ignored, or shunned, or at least to some extent. This is mainly due to ignorance of the profound benefits that come from living a Godly life (or at least making an effort to live such a life). That being said, technological advancement can certainly be beneficial to mankind, but it needs to be coupled with moral and spiritual living, otherwise there will still be suffering. To enter a golden age of both spiritual and material wealth, each person must go within and enter a stillness of body and mind, which is when God starts to manifest, and practice balanced living. Practicing certain techniques such as those given by Self-Realization Fellowship helps each person manifest God within, and from there, express Godliness outwardly at all times.
 
+## Development
+Want to learn to develop smart contracts with Ethereum, and maybe develop a really useful dapp and become a millionaire?
+
+Check out the [Ethereum website](https://www.ethereum.org/)! Then, you can [read the Solidity docs](https://solidity.readthedocs.io/en/develop/). 
+
+If you want to help contribute to core development, there is also:
+* the [Yellow Paper](https://github.com/ethereum/yellowpaper) (make sure that you read the [EIPs](https://github.com/ethereum/EIPs) too since as of Dec 8 it is not up-to-date with the last commit on August 8, while the Constantinople EIPs were implemented in October);\
+* [Viper](https://github.com/ethereum/Viper);
+* [LLL](https://media.consensys.net/an-introduction-to-lll-for-ethereum-smart-contract-development-e26e38ea6c23) (also see [here](https://github.com/ethereum/solidity/tree/develop/liblll) and [here](https://github.com/ethereum/solidity/tree/develop/lllc));
+* [JULIA](https://solidity.readthedocs.io/en/develop/julia.html), an intermediate language for different Ethereum virtual machines;
+* clients such as [Geth](https://github.com/ethereum/go-ethereum), [Parity](https://github.com/paritytech/parity) which is under [Parity Tech](https://github.com/paritytech) a separate organization to the Ethereum Foundation, [C++ Ethereum](https://github.com/ethereum/cpp-ethereum), [Pyethereum](https://github.com/ethereum/pyethereum); 
+* [Serenity](https://github.com/ethereum/pyethereum/tree/serenity);
+* [sharding](https://github.com/ethereum/sharding);
+* [research](https://github.com/ethereum/research) such as Casper;
+* [EWasM](https://github.com/ewasm);
+* [here](https://gist.github.com/Souptacular/fd197b1fac7c6d2660b0bef27a33ed40#lll-and-evm-stack-resources), [here](https://github.com/ethereum/tests) and [here](https://gitter.im/ethereum/tests) if you're interested in testing; and 
+* [many other repositories](https://github.com/ethereum),
+
 <h2>Further reading</h2>
 
-* [Ethereum website](https://www.ethereum.org/)
-* [Ethereum repository on Github](https://github.com/ethereum)
 * [Ethereum room on Gitter](https://gitter.im/ethereum)
 * [Ethereum research forum](https://ethresear.ch/)
 * [Correct by construction Casper prototype](https://ethresear.ch/t/the-correct-by-construction-casper-paper-prototype-published-at-devcon-tear-it-apart/196)
