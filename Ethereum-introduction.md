@@ -1,5 +1,5 @@
 ![Ethereum Homestead gold ingots](https://sustergy.files.wordpress.com/2017/05/ethereum-homestead-background-17.jpg?w=1000)
-<!--Note that you can edit this document visually instead of in HTML e.g. in a Wordpress draft post.-->
+
 Note that due to the lightning-fast pace of development in the Ethereum space, certain parts of this article may be outdated.
 
 <!--Created from https://github.com/ekalinin/github-markdown-toc.-->
