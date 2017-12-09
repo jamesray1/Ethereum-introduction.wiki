@@ -1,3 +1,14 @@
+#page-wrap { 
+  width: 600px; 
+  margin: 15px auto; 
+  position: relative; 
+}
+
+#sidebar { 
+  width: 190px; 
+  position: fixed; 
+  margin-left: 410px; 
+}
    * [About Ethereum](#about-ethereum)
    * [Ethereum decentralized applications (dapps)](#ethereum-decentralized-applications-dapps)
       * [Issues](#issues)
