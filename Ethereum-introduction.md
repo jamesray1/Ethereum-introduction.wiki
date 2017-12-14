@@ -228,7 +228,7 @@ If you want to help contribute to core development, there is also:
 * [sharding](https://github.com/ethereum/sharding);
 * [research](https://github.com/ethereum/research) such as Casper;
 * [EWasM](https://github.com/ewasm);
-* [here](https://gist.github.com/Souptacular/fd197b1fac7c6d2660b0bef27a33ed40#lll-and-evm-stack-resources), [here](https://github.com/ethereum/tests) and [here](https://gitter.im/ethereum/tests) if you're interested in testing; and 
+* if you're interested in testing, see the documentation [here](https://ethereum-tests.readthedocs.io/en/latest/), as well as [the Github tests repo](https://github.com/ethereum/tests), [a Gist here (it is outdated)](https://gist.github.com/Souptacular/fd197b1fac7c6d2660b0bef27a33ed40#lll-and-evm-stack-resources),  and [Gitter here](https://gitter.im/ethereum/tests) ; and 
 * [many other repositories](https://github.com/ethereum).
 
 <h2>Concluding remarks</h2>
