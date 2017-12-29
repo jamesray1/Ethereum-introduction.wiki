@@ -99,7 +99,8 @@ Examples of<strong> local electricity trading</strong> include: <a href="https:/
 * health, e.g. [Etheal](https://etheal.com/), a healthcare service comparison site with a content platform, trust and review / reputation system; an anonymous marketing platform for surveys, ads and communication research where users are paid by pharmaceutical companies; and a platform for building health apps;
 * examples of contracts are [here](https://solidity.readthedocs.io/en/develop/solidity-by-example.html) and [here](https://viper.readthedocs.io/en/latest/viper-by-example.html), e.g. voting, auctions (open or blind), safe remote purchases, micropayment channels, crowdfunding and company stock. Many more can be found on Github, which may be referenced from the whitepaper and the website of a dapp.
 * smart contracts for the legally enforceable and/or liquid transfer of assets, plus related services e.g. [Mattereum](https://mattereum.com/) and [Sweetbridge](https://sweetbridge.com), e.g. settlement, accounting, risk management, resource sharing, and Optimization & Liquid Talent. Also, secure loans with holding of assets e.g cryptocurrenices (locking them up) in exchange for cash (fiat currencies), such as Sweetbridge and [SALT](https://coinmarketcap.com/currencies/salt/);
-* [invoice financing](https://populous.co/)
+* [Veritaseum](http://veritas.veritaseum.com/), which "enables software-driven P2P capital markets without brokerages, banks and traditional exchanges".
+* [invoice financing with Populous](https://populous.co/)
 * [insurance](https://www.stateofthedapps.com/tagged/insurance/);
 
 
