@@ -46,9 +46,11 @@ The mining process to crack cryptographic code (specifically to discover the non
 
 Running on top of the public Ethereum blockchain (with a token) is better than using a private blockchain, or worse, not running on a blockchain at all (thus requiring a trusted third party which increases transaction costs). Running on the public Ethereum blockchain is more secure than a private chain, since the public chain is much longer and has many nodes mining and verifying it. A private chain is more prone to different kinds of attacks, particularly a <a href="https://learncryptography.com/cryptocurrency/51-attack" target="_blank" rel="noopener">51% attack</a>. Having open-source code is important to verify the security and performance of the software, as well as being able to innovate, e.g. with enhancements.
 
-<h2>How do you buy Ether, the currency of Ethereum?</h2>
+# How do you buy and sell Ether, the currency of Ethereum?
 
-The simplest way may be to use [LocalEthereum](https://localethereum.com), where you don't need to go through KYC processes. The creator of this wiki has found that "I can sell Ether for a better deal than I can find with an exchange, without any trading or withdrawal fees, apart from those associated with different payment methods". I like that it has lower fees compared to exchanges. The maker fee (which is what the party of the trade that puts up the offer) is 0.25% while the taker fee is 0.75%. [BTCmarkets](https://btcmarkets.net/fees) has higher fees compared to the maker fee, and higher than the taker fee if the amount is below $3000. I also read about how the platform works, and it seems pretty secure. Additionally, there have been hacks with exchanges like Mt. Gox and Bithumb. That's harder to achieve with localethereum since they can't get access to your funds, they can only settle disputes (if they arise) by sending the funds in the escrow to the buyer or the seller. However, I have been able to find a better deal, at least at certain times, with buying Ether if I buy through [BTCmarkets](https://btcmarkets.net/fees), although that would be slower via BPAY with bank transfer than paying via cash deposit via an ATM or bank."
+TL;DR: compare deals with buying and sell through different exchanges such as P2P ones with an arbitrator like [**LocalEthereum**](https://localethereum.com), or with centralized exchanges (which vary with your local jurisdiction, e.g. in Australia there is [BTCmarkets](https://btcmarkets.net/fees) and in the US there is ).
+
+The simplest way may be to use [**LocalEthereum**](https://localethereum.com), where you don't need to go through KYC processes. The creator of this wiki has found that "I can **sell Ether for a better deal** than I can find with an exchange, without any trading or withdrawal fees, apart from those associated with different payment methods". I like that it has lower fees compared to exchanges. The maker fee (which is what the party of the trade that puts up the offer) is 0.25% while the taker fee is 0.75%. [BTCmarkets](https://btcmarkets.net/fees) has higher fees compared to the maker fee, and higher than the taker fee if the amount is below $3000. I also read about how the platform works, and it seems pretty secure. Additionally, there have been hacks with exchanges like Mt. Gox and Bithumb. That's harder to achieve with localethereum since they can't get access to your funds, they can only settle disputes (if they arise) by sending the funds in the escrow to the buyer or the seller. However, I have been able to find a **better deal**, at least at certain times, with buying Ether if I buy through [**BTCmarkets**](https://btcmarkets.net/fees), although that would be slower via BPAY with bank transfer than paying via cash deposit via an ATM or bank."
 
 More information about Ether is [here](http://ethdocs.org/en/latest/ether.html).
 
@@ -125,7 +127,7 @@ Based on my research below, <strong>if you're in Australia</strong> 🇦🇺 (
 </tr>
 </tbody>
 </table>
-<h3>More details about what I've tried (not very necessary to know)</h3>
+## # More details about what I've tried (not very necessary to know)
 I bought BTC in a different way. Step 2 worked for me. I will try step 1 next time I buy more BTC.
 
 I created an account on btcmarkets.net, verified my email address, tried to login, but couldn't. I tried to disable two factor authentication, but it asked for my mobile number, which I didn't enter when I created my account. I tried to reset my password and log in again, but that didn't work. I entered my email address correctly. I sent a message to support to ask for help. I figured out that my password was too long, and have notified btcmarkets.net. After creating a password of 23 characters, I was able to log in. I created another password of 56 characters using Chinese characters, emojis and ASCII characters, and was able to log in. (Incidentally, it is a hassle to do this, so a decentralised, private password generator would be wonderful.)
@@ -146,7 +148,7 @@ I have been able to deposit funds into Coinjar (needing to be less than the tran
 
 I will not discuss trading (which I mean buying with the intention to sell most or all of the purchase at any future time particularly in the short term in order to realize a profit) as I am not very interested in trying to guess the short-term direction of markets (although I admit that trading helps to provide liquidity).
 
-## Development
+# Development
 Want to learn to develop smart contracts with Ethereum, and maybe develop a really useful dapp and become a millionaire?
 
 Check out the [Ethereum website](https://www.ethereum.org/)! Then, you can [read the Solidity docs](https://solidity.readthedocs.io/en/develop/). 
@@ -164,13 +166,13 @@ If you want to help contribute to core development, there is also:
 * if you're interested in testing, see the documentation [here](https://ethereum-tests.readthedocs.io/en/latest/), as well as [the Github tests repo](https://github.com/ethereum/tests), [a Gist here (it is outdated)](https://gist.github.com/Souptacular/fd197b1fac7c6d2660b0bef27a33ed40#lll-and-evm-stack-resources),  and [Gitter here](https://gitter.im/ethereum/tests) ; and 
 * [many other repositories](https://github.com/ethereum).
 
-<h2>Concluding remarks</h2>
+# Concluding remarks
 
 Ether certainly seems like a good investment, and a good alternative to using fiat currencies, as well as an enabler for otherwise uneconomical business, due to lower transaction costs. It's more decentralized nature than central banks has advantages for trade from a local to global scale. With governance applications and systems on top Ethereum, it is even possible to do away with the hindering borders surmounted by nation-states. By doing away with these borders, society can be more open, inclusive and equitable.
 
 However, all technology can only help mankind and the world to a certain extent. What is more important is for each and every person to become increasingly blissful. Each person must go within and enter a stillness of body and mind, which is when that bliss starts to manifest, and practice balanced living. Practicing certain techniques such as those given by Self-Realization Fellowship, such as daily Kriya yoga meditation, developing unconditional love that starts in the heart, keeping the mind at the point between the eyebrows, and moral living, helps each person manifest that bliss within, and from there, express that bliss outwardly at all times.
 
-<h2>Further reading</h2>
+# Further reading
 
 * [Ethereum room on Gitter](https://gitter.im/ethereum)
 * [Ethereum research forum](https://ethresear.ch/)
