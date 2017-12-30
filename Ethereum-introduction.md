@@ -130,7 +130,9 @@ Based on my research below, <strong>if you're in Australia</strong> 🇦🇺 (
 </tr>
 </tbody>
 </table>
-## # More details about what I've tried (not very necessary to know)
+
+## More details about what I've tried (not very necessary to know)
+
 I bought BTC in a different way. Step 2 worked for me. I will try step 1 next time I buy more BTC.
 
 I created an account on btcmarkets.net, verified my email address, tried to login, but couldn't. I tried to disable two factor authentication, but it asked for my mobile number, which I didn't enter when I created my account. I tried to reset my password and log in again, but that didn't work. I entered my email address correctly. I sent a message to support to ask for help. I figured out that my password was too long, and have notified btcmarkets.net. After creating a password of 23 characters, I was able to log in. I created another password of 56 characters using Chinese characters, emojis and ASCII characters, and was able to log in. (Incidentally, it is a hassle to do this, so a decentralised, private password generator would be wonderful.)
