@@ -3,7 +3,7 @@
 ## Table of Contents
    * [About Ethereum](https://github.com/jamesray1/Ethereum-introduction/wiki/Ethereum-introduction#about-ethereum)
    * [Uses](https://github.com/jamesray1/Ethereum-introduction/wiki/Ethereum-introduction#uses)
-      * [List of dapps](https://github.com/jamesray1/Ethereum-introduction/wiki/Ethereum-introductionDecentralized-applications-(dapps))
+      * [List of dapps](https://github.com/jamesray1/Ethereum-introduction/wiki/Decentralized-applications-(dapps))
    * [Issues](https://github.com/jamesray1/Ethereum-introduction/wiki/Ethereum-introduction#issues)
       * [Scalability](https://github.com/jamesray1/Ethereum-introduction/wiki/https://github.com/jamesray1/Ethereum-introduction/wiki/Ethereum-introduction#scalability)
       * [Proof of work / proof of stake / other proving methods](https://github.com/jamesray1/Ethereum-introduction/wiki/Ethereum-introduction#proof-of-work--proof-of-stake--other-proving-methods)
