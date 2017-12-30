@@ -1,7 +1,6 @@
-# Ethereum Wiki introduction
+# [Ethereum introduction](https://github.com/jamesray1/Ethereum-introduction/wiki/Ethereum-introduction)
 
-Table of Contents
-=================
+## Table of Contents
    * [About Ethereum](#about-ethereum)
    * [Uses](#uses)
       * [List of dapps](#list-of-dapps)
