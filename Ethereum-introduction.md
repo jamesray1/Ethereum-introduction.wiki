@@ -2,19 +2,6 @@
 
 Note that due to the lightning-fast pace of development in the Ethereum space with core development and dapps continually being launched, certain parts of this article may be outdated. You can help by keeping it up to date!
 
-<!--Created from https://github.com/ekalinin/github-markdown-toc.-->
-Table of Contents
-=================
-
-   * [About Ethereum](#about-ethereum)
-   * [Ethereum decentralized applications (dapps)](#ethereum-decentralized-applications-dapps)
-      * [Issues](#issues)
-         * [Proof of work / proof of stake / other proving methods](#proof-of-work--proof-of-stake--other-proving-methods)
-      * [How do you buy Ether, the currency of Ethereum?](#how-do-you-buy-ether-the-currency-of-ethereum)
-         * [More details about what I've tried (not very necessary to know)](#more-details-about-what-ive-tried-not-very-necessary-to-know)
-      * [Development](#development)
-      * [Concluding remarks](#concluding-remarks)
-      * [Further reading](#further-reading)
 
 # About Ethereum
 <a href="https://www.ethereum.org/" target="_blank" rel="nofollow noopener noreferrer">Ethereum</a> is a decentralized blockchain platform for "building unstoppable applications", while Ether is the cryptocurrency used on this platform. Ethereum has been described in several ways, such as:
