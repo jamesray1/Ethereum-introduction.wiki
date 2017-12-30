@@ -1,7 +1,19 @@
 ![Ethereum Homestead gold ingots](https://sustergy.files.wordpress.com/2017/05/ethereum-homestead-background-17.jpg?w=1000)
 
 Note that due to the lightning-fast pace of development in the Ethereum space with core development and dapps continually being launched, certain parts of this article may be outdated. You can help by keeping it up to date!
+<-- Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)-->
+Table of Contents
+=================
 
+   * [About Ethereum](#about-ethereum)
+   * [Uses](#uses)
+   * [Issues](#issues)
+      * [Proof of work / proof of stake / other proving methods](#proof-of-work--proof-of-stake--other-proving-methods)
+   * [How do you buy and sell Ether, the currency of Ethereum?](#how-do-you-buy-and-sell-ether-the-currency-of-ethereum)
+      * [Table of exchanges](#table-of-exchanges)
+   * [Development](#development)
+   * [Concluding remarks](#concluding-remarks)
+   * [Further reading](#further-reading)
 
 # About Ethereum
 <a href="https://www.ethereum.org/" target="_blank" rel="nofollow noopener noreferrer">Ethereum</a> is a decentralized blockchain platform for "building unstoppable applications", while Ether is the cryptocurrency used on this platform. Ethereum has been described in several ways, such as:
