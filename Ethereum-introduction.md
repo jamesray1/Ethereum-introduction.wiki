@@ -218,3 +218,5 @@ However, all technology can only help mankind and the world to a certain extent.
 * [Ethereum wiki](https://en.wikipedia.org/wiki/Ethereum)
 * [Ethereum and the hodlers that love them](https://www.reddit.com/r/ethtrader/comments/6jyn9y/ethereum_the_hodlors_that_love_them/)
 </ul>
+
+This article was originally created here in May 2017, and has been regularly updated since then: https://sustergy.wordpress.com/2017/05/18/why-buy-ether-and-how/.
