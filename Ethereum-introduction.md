@@ -158,6 +158,44 @@ Based on my research below, <strong>if you're in Australia</strong> 🇦🇺 (
 </tbody>
 </table>
 
+Exchanges are listed in [this article](https://medium.com/@Ethereum_AI/ethereum-introduction-what-exactly-is-it-why-care-how-to-invest-9a627ab04408), which I've copied and pasted (repetition is OK):
+
+**America, US dollars**
+
+https://www.coinbase.com
+
+https://gemini.com/
+
+**Australian Dollar**
+
+https://btcmarkets.net/
+
+**Canadian Dollar**
+
+https://www.quadrigacx.com
+
+**Chinese Yuan**
+
+https://www.huobi.com
+
+https://www.okcoin.com
+
+https://yunbi.com
+
+**European Euros**
+
+https://www.kraken.com
+
+**Mexican Peso**
+
+https://bitso.com
+
+**South Korean Won**
+
+https://coinone.co.kr/
+
+https://www.bithumb.com/
+
 ## More details about what I've tried (not very necessary to know)
 
 I bought BTC in a different way. Step 2 worked for me. I will try step 1 next time I buy more BTC.
@@ -219,4 +257,4 @@ However, all technology can only help mankind and the world to a certain extent.
 * [Ethereum and the hodlers that love them](https://www.reddit.com/r/ethtrader/comments/6jyn9y/ethereum_the_hodlors_that_love_them/)
 </ul>
 
-This article was originally created here in May 2017, and has been regularly updated since then: https://sustergy.wordpress.com/2017/05/18/why-buy-ether-and-how/. Feel free to send a donation to the principal author at jamesray.eth, or make edits to it yourself, or fork it!
+This article was originally created here in May 2017, and has been regularly updated since then: https://sustergy.wordpress.com/2017/05/18/why-buy-ether-and-how/. Feel free to send a donation to the initial author at jamesray.eth, or make edits to it yourself, or fork it!
