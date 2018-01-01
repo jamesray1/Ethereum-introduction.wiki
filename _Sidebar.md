@@ -5,7 +5,7 @@
    * [Uses](https://github.com/jamesray1/Ethereum-introduction/wiki/Ethereum-introduction#uses)
       * [List of dapps](https://github.com/jamesray1/Ethereum-introduction/wiki/Decentralized-applications-(dapps))
    * [Issues](https://github.com/jamesray1/Ethereum-introduction/wiki/Ethereum-introduction#issues)
-      * [Scalability]https://github.com/jamesray1/Ethereum-introduction/wiki/Ethereum-introduction#scalability)
+      * [Scalability](https://github.com/jamesray1/Ethereum-introduction/wiki/Ethereum-introduction#scalability)
       * [Proof of work / proof of stake / other proving methods](https://github.com/jamesray1/Ethereum-introduction/wiki/Ethereum-introduction#proof-of-work--proof-of-stake--other-proving-methods)
    * [How do you buy and sell Ether, the currency of Ethereum?](https://github.com/jamesray1/Ethereum-introduction/wiki/Ethereum-introduction#how-do-you-buy-and-sell-ether-the-currency-of-ethereum)
       * [Table of exchanges](https://github.com/jamesray1/Ethereum-introduction/wiki/Ethereum-introduction#table-of-exchanges)
