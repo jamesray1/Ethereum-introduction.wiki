@@ -192,8 +192,8 @@ If you want to help contribute to core development, there is also:
 * [JULIA](https://solidity.readthedocs.io/en/develop/julia.html), an intermediate language for different Ethereum virtual machines;
 * clients such as [Geth](https://github.com/ethereum/go-ethereum), [Parity](https://github.com/paritytech/parity) which is under [Parity Tech](https://github.com/paritytech) a separate organization to the Ethereum Foundation, [C++ Ethereum](https://github.com/ethereum/cpp-ethereum), [Pyethereum](https://github.com/ethereum/pyethereum); 
 * [Serenity](https://github.com/ethereum/pyethereum/tree/serenity);
-* [sharding](https://github.com/ethereum/sharding);
-* [research](https://github.com/ethereum/research) such as Casper;
+* [sharding](https://github.com/ethereum/sharding/blob/develop/docs/doc.md);
+* [research](https://github.com/ethereum/research) such as stateless clients, sharding, scalability improvements, Casper and more;
 * [EWasM](https://github.com/ewasm);
 * if you're interested in testing, see the documentation [here](https://ethereum-tests.readthedocs.io/en/latest/), as well as [the Github tests repo](https://github.com/ethereum/tests), [a Gist here (it is outdated)](https://gist.github.com/Souptacular/fd197b1fac7c6d2660b0bef27a33ed40#lll-and-evm-stack-resources),  and [Gitter here](https://gitter.im/ethereum/tests) ; and 
 * [many other repositories](https://github.com/ethereum).
@@ -219,4 +219,4 @@ However, all technology can only help mankind and the world to a certain extent.
 * [Ethereum and the hodlers that love them](https://www.reddit.com/r/ethtrader/comments/6jyn9y/ethereum_the_hodlors_that_love_them/)
 </ul>
 
-This article was originally created here in May 2017, and has been regularly updated since then: https://sustergy.wordpress.com/2017/05/18/why-buy-ether-and-how/.
+This article was originally created here in May 2017, and has been regularly updated since then: https://sustergy.wordpress.com/2017/05/18/why-buy-ether-and-how/. Feel free to send a donation to the principal author at jamesray.eth, or make edits to it yourself, or fork it!
